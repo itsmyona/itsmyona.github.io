@@ -5,46 +5,101 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Myona</title>
     <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
         body {
             background-color: #fcecef;
-            margin: 0;
-            padding: 2rem;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Age Gate Overlay */
+        #age-gate {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fcecef;
             display: flex;
             flex-direction: column;
+            justify-content: center;
             align-items: center;
-            font-family: sans-serif;
+            padding: 2rem;
+            z-index: 1000;
             text-align: center;
         }
+
+        .gate-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .gate-subtitle {
+            margin-bottom: 2rem;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .gate-btn {
+            background-color: #111;
+            color: #fff;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            font-size: 1rem;
+            cursor: pointer;
+            width: 220px;
+            font-weight: bold;
+        }
+
+        .gate-btn.exit {
+            background-color: transparent;
+            color: #666;
+            margin-top: 1rem;
+            border: 1px solid #ddd;
+        }
+
+        /* Profile Content */
+        #profile-content {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            padding: 2rem 0;
+        }
+
         .profile-pic {
             width: 120px;
             height: 120px;
             border-radius: 50%;
             object-fit: cover;
             margin-bottom: 1rem;
+            border: 3px solid #fff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         }
+
         h1 {
-            margin: 0 0 1.5rem 0;
+            margin-bottom: 2rem;
             color: #333;
+            font-size: 1.8rem;
         }
+
         .btn {
             display: block;
-            width: 80%;
-            max-width: 300px;
-            margin: 0.5rem 0;
+            width: 100%;
+            margin: 0.75rem 0;
             padding: 1rem;
             background-color: #fff;
             border: 1px solid #ddd;
             border-radius: 30px;
-            text-decoration: none;
-            color: #333;
-            font-weight: bold;
-        }
-    </style>
-</head>
-<body>
-    <img src="https://i.ibb.co/gFZypcf1/05-D899-BC-7951-49-D9-9-E4-A-5-BB6-E2-A200-D0.jpg" alt="Profile Picture" class="profile-pic">
-    <h1>Myona</h1>
-    <a href=https://fansly.com/Myona class="btn">Fansly</a>
-    <a href=https://onlyfans.com/myonaaa== class="btn">OnlyFans</a>
-</body>
-</html>
