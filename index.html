@@ -1,86 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Myona</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background-color: #eab3c6;
-      color: #111111;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      text-align: center;
-    }
-    .name-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      font-size: 28px;
-      font-weight: 500;
-      margin-bottom: 10px;
-    }
-    .status {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      font-size: 15px;
-      color: #333333;
-      margin-bottom: 30px;
-    }
-    .dot {
-      width: 9px;
-      height: 9px;
-      background-color: #4ade80;
-      border-radius: 50%;
-    }
-    .btn-group {
-      width: 100%;
-      max-width: 340px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-    .btn {
-      width: 100%;
-      border: none;
-      border-radius: 999px;
-      padding: 20px 24px;
-      font-size: 16px;
-      font-weight: 500;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-    }
-    .btn-free { background-color: #ffffff; color: #111111; }
-    .btn-vip { background-color: #0b0b0b; color: #ffffff; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myona</title>
+    <style>
+        body {
+            background-color: #fcecef;
+            margin: 0;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: sans-serif;
+            text-align: center;
+        }
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+        }
+        h1 {
+            margin: 0 0 1.5rem 0;
+            color: #333;
+        }
+        .btn {
+            display: block;
+            width: 80%;
+            max-width: 300px;
+            margin: 0.5rem 0;
+            padding: 1rem;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
-  <div class="name-row">
-    <span>MYONA</span>
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="#3897f0">
-      <path d="M12 2l2.4 2.1 3.2-.3.9 3.1 2.8 1.6-1.1 3 .9 3.1-2.9 1.4-.9 3.1-3.2-.4L12 21l-2.4-2.1-3.2.4-.9-3.1-2.9-1.4.9-3.1-1.1-3 2.8-1.6.9-3.1 3.2.3L12 2zm-1.2 13.2l5.2-5.2-1.4-1.4-3.8 3.8-1.8-1.8-1.4 1.4 3.2 3.2z"/>
-    </svg>
-  </div>
-  <div class="status"><span class="dot"></span><span>Online</span></div>
-  <div class="btn-group">
-    <button class="btn btn-free" onclick="go('aHR0cHM6Ly9mYW5zbHkuY29tL015b25h')">FREE PAGE 😊</button>
-    <button class="btn btn-vip" onclick="go('PASTE_ONLYFANS_CODE_HERE')">VIP PAGE (TAP ME)</button>
-  </div>
-  <script>
-    function go(u) { window.location.href = atob(u); }
-  </script>
+    <img src="https://i.ibb.co/gFZypcf1/05-D899-BC-7951-49-D9-9-E4-A-5-BB6-E2-A200-D0.jpg" alt="Profile Picture" class="profile-pic">
+    <h1>Myona</h1>
+    <a href="https://fansly.com" class="btn">Fansly</a>
+    <a href="https://onlyfans.com" class="btn">OnlyFans</a>
 </body>
 </html>
